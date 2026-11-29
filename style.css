@@ -1,0 +1,228 @@
+/* PENGATURAN DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(216, 216, 216);
+    color: rgb(51, 65, 85);
+    line-height: 1.7;
+}
+
+/* BAGIAN HEADER */
+
+header {
+    background: linear-gradient(
+        135deg,
+        rgb(15, 23, 42),
+        rgb(30, 41, 59)
+    );
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+/* GARIS DEKORATIF DI BAWAH NAMA */
+header h1::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 3px;
+    background-color: rgb(212, 175, 55);
+    margin: 15px auto;
+    border-radius: 5px;
+}
+/* DESKRIPSI DI BAWAH NAMA */
+header p {
+    font-size: 17px;
+    color: rgb(226, 232, 240);
+    letter-spacing: 0.5px;
+    margin-top: 8px;
+}
+/* FOTO PROFIL */
+
+header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid rgb(212, 175, 55);
+    margin-top: 20px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* EFEK KETIKA KURSOR DIARAHKAN KE FOTO */
+header img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 18px rgba(212, 175, 55, 0.6);
+}
+
+/* KONTEN BIODATA */
+
+main {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: rgb(255, 255, 255);
+    padding: 25px;
+    margin-bottom: 24px;
+    border-radius: 12px;
+    border: 2px solid rgb(15, 23, 42);
+    box-shadow: o 4px 10px rgba(0, 0, 0, 0.10);
+
+    transition: transform 0.3s ease,box-shadow 0.3 ease;
+}
+
+/* JUDUL SETIAP BAGIAN */
+
+section h2 {
+    color: rgb(15, 23, 42);
+    margin-bottom: 12px;
+    border-bottom: 2px solid rgb(212, 175, 55);
+    padding-bottom: 8px;
+}
+
+/* DAFTAR PENDIDIKAN */
+
+section ul {
+    padding-left: 25px;
+}
+/* EFEK KETIKA KURSOR DIARAHKAN KE KOTAK */
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+}
+/* BAGIAN FOOTER */
+footer {
+    background: linear-gradient(
+        135deg,
+        rgb(15, 23, 42),
+        rgb(30, 41, 59)
+    );
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 3px solid rgb(212, 175, 55);
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+/* TAMPILAN RESPONSIF UNTUK HP */
+
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    header img {
+        width: 120px;
+        height: 120px;
+    }
+
+    main {
+        padding: 0 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    section h2 {
+        font-size: 20px;
+    }
+
+    footer {
+        font-size: 14px;
+    }
+
+}
+/* TAMPILAN TAUTAN */
+a {
+    color: rgb(15, 23, 42);
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* EFEK KETIKA KURSOR DIARAHKAN KE TAUTAN */
+a:hover {
+    color: rgb(212, 175, 55);
+    text-decoration: underline;
+}
+/* PENGATURAN TEKS DALAM KOTAK */
+section p {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+/* PENGATURAN DAFTAR PENDIDIKAN */
+section li {
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+/* JARAK ANTARA JUDUL DAN ISI */
+section h2 {
+    margin-bottom: 15px;
+}
+/* WARNA IKON MEDIA SOSIAL DAN KONTAK */
+.fa-instagram {
+    color: #E1306C;
+}
+
+.fa-tiktok {
+    color: #000000;
+}
+
+.fa-whatsapp {
+    color: #25D366;
+}
+
+.fa-envelope {
+    color: #D44638;
+}
+
+/* UKURAN DAN JARAK IKON */
+section i {
+    font-size: 18px;
+    margin-right: 6px;
+}
+/* ANIMASI IKON */
+section i {
+    transition: transform 0.3s ease;
+}
+
+/* EFEK KETIKA KURSOR DIARAHKAN KE IKON */
+section p:hover i {
+    transform: scale(1.3);
+}
+/* ANIMASI KEMUNCULAN KOTAK */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+section {
+    animation: fadeIn 0.8s ease forwards;
+}
